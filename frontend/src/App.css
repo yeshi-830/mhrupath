@@ -5831,7 +5831,7 @@ video {
   .date-chip {
     white-space: normal;
   }
-
+}
 
 @media (prefers-reduced-motion: reduce) {
   *,
